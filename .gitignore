@@ -1,0 +1,11 @@
+# Logs e saídas temporárias de ferramentas
+*.log
+*.tmp
+
+# Arquivos de sistema
+.DS_Store
+Thumbs.db
+
+# Ambientes virtuais (caso use scripts auxiliares em Python)
+venv/
+__pycache__/
